@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Expo / build output
+.expo/
+**/.expo/
+dist/
+web-build/
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Local environment files
+.env
+.env.*
+!backend/.env.example
+
+# OS / editor
+.DS_Store
+.vscode/
